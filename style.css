@@ -1,0 +1,84 @@
+ body{
+ font-family: Arial, sans-serif;
+      background: #f0f4ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .box {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      width: 320px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    }
+
+    /* Hide register by default using checkbox trick */
+    #toggle { display: none; }
+
+    .login-form, .register-form { display: block; }
+    #toggle:checked ~ .login-form  { display: none; }
+    #toggle:checked ~ .register-form { display: block; }
+    .register-form { display: none; }
+
+    h2 {
+      margin: 0 0 20px;
+      color: #333;
+      font-size: 22px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px 12px;
+      margin: 8px 0;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+      box-sizing: border-box;
+      transition: border-color 0.3s;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #667eea;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #667eea;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #5563d1;
+    }
+
+    .switch {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 13px;
+      color: #666;
+    }
+
+    .switch label {
+      color: #667eea;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .switch label:hover {
+      text-decoration: underline;
+    }
